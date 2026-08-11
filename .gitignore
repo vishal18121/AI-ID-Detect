@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+uploads/
+frontend/dist/
+.env
+.env.*
+*.zip
+ai-model/templates/Images/
+ai-model/templates/Annotations/
