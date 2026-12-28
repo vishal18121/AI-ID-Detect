@@ -73,3 +73,6 @@ export default defineConfig([
 ])
 
 ```
+
+
+uvicorn app:app --reload --port 8000
